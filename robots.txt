@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /review/
+Sitemap: https://memewar.fr/sitemap.xml
